@@ -1,0 +1,9 @@
+2026-05-10 11:03:44,336 - ERROR - Correo inválido
+2026-05-10 11:03:44,336 - ERROR - El precio debe ser mayor que cero
+2026-05-10 11:03:44,337 - ERROR - La duración debe ser mayor que cero
+2026-05-10 11:05:40,662 - ERROR - Correo inválido
+2026-05-10 11:05:40,663 - ERROR - El precio debe ser mayor que cero
+2026-05-10 11:05:40,664 - ERROR - La duración debe ser mayor que cero
+2026-05-10 11:45:44,259 - ERROR - Correo inválido
+2026-05-10 11:45:44,259 - ERROR - El precio debe ser mayor que cero
+2026-05-10 11:45:44,260 - ERROR - La duración debe ser mayor que cero
